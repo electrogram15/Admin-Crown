@@ -41,7 +41,7 @@ public class CrownCommandBox implements ModInitializer {
                         }
                         String cmd = StringArgumentType.getString(ctx, "command");
                         if (cmd.startsWith("/")) cmd = cmd.substring(1);
-                        CommandSourceStack boosted = src.withPermission(LevelBasedPermissionSet.OWNER);
+                        CommandSourceStack boosted = src.withPermission(LevelBasedPermissionSet.OWNER).withSuppressedOutput();
                         src.getServer().getCommands().performPrefixedCommand(boosted, cmd);
                         return 1;
                     }))));
