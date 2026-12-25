@@ -24,7 +24,7 @@ public class CrownCommandBox implements ModInitializer {
     static boolean wearingCrown(CommandSourceStack src) {
         if (!(src.getEntity() instanceof ServerPlayer p)) return false;
         CustomData data = p.getItemBySlot(EquipmentSlot.HEAD).get(DataComponents.CUSTOM_DATA);
-        return data != null && data.contains("admin_crown");
+          return data != null && data.copyTag().get("admin_crown") != null;
     }
 
     @Override
