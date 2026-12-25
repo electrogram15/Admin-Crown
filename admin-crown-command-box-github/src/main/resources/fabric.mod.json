@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "admincrown_commandbox",
+	"version": "${version}",
+	"name": "Admin Crown Command Box",
+	"description": "Type /crown <any command> while wearing the Admin Crown.",
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": { "main": ["admincrown.CrownCommandBox"] },
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
